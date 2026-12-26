@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="out"><PatternLayout pattern="[%d{HH:mm:ss} %level] %m%n"/></Console>
+        <File name="log" fileName="logs/neo18-server.log" append="true">
+            <PatternLayout pattern="[%d{ISO8601} %thread/%level] %m%n"/>
+        </File>
+    </Appenders>
+    <Loggers>
+        <Root level="info"><AppenderRef ref="out"/><AppenderRef ref="log"/></Root>
+    </Loggers>
+</Configuration>

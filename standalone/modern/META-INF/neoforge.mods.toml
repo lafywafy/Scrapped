@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="LGPL-2.1-only"
+[[mods]]
+modId="modernprobe"
+version="1.2.3"
+displayName="Java 17 test module"
+
+[[dependencies.modernprobe]]
+modId="minecraft"
+type="required"
+versionRange="[1.8,1.9)"
+side="BOTH"

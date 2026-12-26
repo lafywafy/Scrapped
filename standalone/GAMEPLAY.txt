@@ -1,0 +1,51 @@
+Minecraft Java 1.8 standalone test results, 2026-12-26
+Java 8 integrated demo server and graphical client. Prior save
+[probe] Persistence starts 4 -> 5, FE 1500 -> 1625, water mB 700 -> 750
+Next launch with the same world
+[NeoForge18] Vanilla 1.8 client
+[NeoForge18] Hooked bsu
+[NeoForge18] Hooked ahd
+[NeoForge18] Hooked cen
+[NeoForge18] Hooked alq
+[NeoForge18] Hooked net/minecraft/server/MinecraftServer
+[NeoForge18] Hooked qt
+[NeoForge18] Hooked atr
+[NeoForge18] Verified block and item example:slate at ID 3000
+[example] Verified example:token at ID 5100
+[NeoForge18] Loaded resources from example.jar
+[NeoForge18] Hooked cqh
+[NeoForge18] Bound inventory model example:slate
+[NeoForge18] Bound inventory model example:token
+[NeoForge18] Hooked cji
+[NeoForge18] Hooked cee
+[probe] Starting demo world
+[example] First server tick
+[probe] Persistence starts 5 -> 6, FE 1625 -> 1750, water mB 750 -> 800
+[probe] Placed, read back and restored example:slate
+[probe] Native water propagated and 1000 mB recovered at tick 7
+[probe] Restored all 75 temporary basin cells
+[NeoForge18] Hooked rj
+[probe] Client level tick
+[example] World render callback
+[example] HUD drawn
+[NeoForge18] Registry sync verified (538 entries)
+[example] Payload round trip OK
+[probe] Stopping at 4 client level ticks
+Visual inspection passed for the 900x540 frame including temporary slate model, item icons, wireframe, gauges, registry count and vanilla HUD. Offscreen state test passed.
+
+Java 21 dedicated server, local TCP, two simulated peers and a third mismatched peer. No remote or authenticated clients.
+[NeoForge18] consolefilter compatibility profile for neoforge [21.1.0,)
+[NeoForge18] consolefilter compatibility profile for minecraft [1.21.1, 1.22)
+[NeoForge18] neoeventbenchmark compatibility profile for neoforge [21,)
+[NeoForge18] neoeventbenchmark compatibility profile for minecraft [1.21.1,1.22)
+Filters loaded from config: [fell from a high place, drowned]
+[modernprobe] Java 17 entry point and TOML version 1.2.3
+[NeoForge18] Registered /neoeventbenchmark
+[probe] Persistence starts 0 -> 1, FE 1000 -> 1125, water mB 500 -> 550
+[probe] Native lava propagated and 1000 mB recovered at tick 31
+[probe] Restored all 75 temporary basin cells
+EventBenchmark completed test1 and test2 with 10 iterations each. ConsoleFilter allowed the nonmatching control message and suppressed the matching one.
+NeoPeerB: verified pong and 15622 registry bytes
+NeoPeerA: verified pong and 15622 registry bytes
+NeoMismatch: rejected for registry mismatch
+MultiplayerTest passed
